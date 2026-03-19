@@ -1,0 +1,6 @@
+<?php if (is_logged_in()): ?>
+<!-- If logged in, show simple modal to confirm and go to checkout -->
+<div class="modal fade" id="buyModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">Xác nhận mua</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Bạn sẽ được chuyển tới trang thanh toán để xác nhận đơn hàng.</p></div><div class="modal-footer"><a href="checkout.php" class="btn btn-primary">Tiến hành đặt hàng</a><button class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button></div></div></div></div>
+<?php else: ?>
+<div class="modal fade" id="buyModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">Cần đăng nhập</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Vui lòng đăng nhập hoặc đăng ký để đặt hàng.</p></div><div class="modal-footer"><button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#authModal" data-bs-dismiss="modal">Đăng nhập / Đăng ký</button><button class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button></div></div></div></div>
+<?php endif; ?>

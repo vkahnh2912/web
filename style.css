@@ -1,0 +1,12 @@
+
+
+.banner-img {
+  max-height: 350px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.6s ease, filter 0.6s ease;
+}
+.banner-img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
